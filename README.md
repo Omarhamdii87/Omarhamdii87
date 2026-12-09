@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.png" alt="Omar Hamdy. Engineer first, Cairo. I build the tools lenders use to prove what they fund." width="100%"></p>
 
-**Engineer first.** I trained in electronics and communications, ran network operations at Telecom Egypt, built a home automation product and worked as a Blockchain Research Analyst at Three Arrows Capital. Today I work on development bank credit lines in Cairo, on the lender's side, and I build the tools that job keeps asking for.
+**Engineer first.** I trained in electronics and communications, ran network operations at Telecom Egypt, built a home automation product and worked as a Blockchain Research Analyst at Three Arrows Capital. Today I work on development bank credit lines in Cairo, and I build the tools that job keeps asking for.
 
 If a check runs twice by hand, I build it once in code.
 
@@ -8,12 +8,16 @@ If a check runs twice by hand, I build it once in code.
 
 | | |
 |---|---|
-| [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | CBAM default values for Egypt on 260 CN lines, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.23898572](https://doi.org/10.5281/zenodo.23898572) |
+| [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | CBAM default values for Egypt on 260 CN lines, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
 | [**omarhamdy.com**](https://omarhamdy.com/?src=github) | A bilingual site I wrote from scratch: a Python generator with no runtime dependencies builds 380+ English and Arabic pages, draws its own social images, charts and A4 PDFs with Playwright, renders in CI on GitHub Actions and runs on Cloudflare Pages with an event counter that stores no identifier |
 | [**CBAM cost calculator**](https://omarhamdy.com/cbam-calculator/?src=github) | Certificates and cost on the EU default and on verified data. Runs in the browser, sends nothing |
 | [**CBAM readiness check**](https://omarhamdy.com/cbam-check/?src=github) | Five questions that show an exporter what the EU buyer will ask for |
 | [**Rules tracker**](https://omarhamdy.com/tracker/?src=github) | Sustainable finance rules for Egypt, six Gulf states and EU CBAM, each row with its official source, a change log and an RSS feed |
 | [**Condition Precedent**](https://conditionprecedent.substack.com/?utm_source=github) | My newsletter in English and [Arabic](https://alshart.substack.com/?utm_source=github). Issue headers, tables and charts are generated in code from one brand system |
+
+### Writing
+
+- [**I Turned the EU's Carbon Border Rules Into Code. Per Tonne, 2026 Is the Cheapest Year**](https://hackernoon.com/i-turned-the-eus-carbon-border-rules-into-code-per-tonne-2026-is-the-cheapest-year), HackerNoon, 7 December 2026. Walkthrough of the CBAM certificate formula in 160 lines of tested Python and the 2026 to 2034 schedule.
 
 ### Before finance
 
