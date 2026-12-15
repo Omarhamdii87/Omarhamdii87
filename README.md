@@ -26,6 +26,7 @@ For a question about the Python formula or a data row, [open a public discussion
 
 - [Check a loan book](https://omarhamdy.com/newsletter/#example). Correct the recycling loan, then see what the remaining four errors do to the total.
 - [Compare two electricity figures](https://omarhamdy.com/research/#grid-test). Keep emissions from 56 power plants fixed and change which generation you count.
+- [Read the Python notebook](https://nbviewer.org/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb) or [change the order in Colab](https://colab.research.google.com/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb). Why does a 200-tonne order balance at one mix and miss by a tonne at another?
 - [Browse the product data](https://huggingface.co/datasets/omarhamdym/cbam-egypt-defaults) or [read the methods](https://omarhamdy.com/research/).
 
 ### Writing
