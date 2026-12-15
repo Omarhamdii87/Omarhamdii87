@@ -4,11 +4,15 @@
 
 If a check runs twice by hand, I build it once in code.
 
+**Checking a shipment to the EU?** [Try the calculator](https://omarhamdy.com/cbam-calculator/?src=github) with one product. If the buyer’s estimate differs, [request a review of that product](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-cbam).
+
+For a question about the Python formula or a data row, [open a public discussion](https://github.com/Omarhamdii87/cbam-egypt-data/discussions). Use a fictional example and keep company documents private.
+
 ### Building now
 
 | | |
 |---|---|
-| [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | CBAM default values for Egypt on 260 CN lines, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
+| [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | Egyptian CBAM defaults for 260 product codes, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
 | [**omarhamdy.com**](https://omarhamdy.com/?src=github) | A bilingual site I wrote from scratch: a Python generator with no runtime dependencies builds 380+ English and Arabic pages, draws its own social images, charts and A4 PDFs with Playwright, renders in CI on GitHub Actions and runs on Cloudflare Pages with an event counter that stores no identifier |
 | [**CBAM cost calculator**](https://omarhamdy.com/cbam-calculator/?src=github) | Certificates and cost on the EU default and on verified data. Runs in the browser, sends nothing |
 | [**CBAM readiness check**](https://omarhamdy.com/cbam-check/?src=github) | Five questions that show an exporter what the EU buyer will ask for |
@@ -21,7 +25,7 @@ If a check runs twice by hand, I build it once in code.
 
 ### Before finance
 
-- **Telecom Egypt, network operations.** 99.5 per cent uptime through 100+ daily checks; analysed 5,000+ logged faults and cut repeat incidents by about 30 per cent.
+- **Telecom Egypt, network operations.** 99.5 per cent uptime through 100+ daily checks. Analysed 5,000+ logged faults and cut repeat incidents by about 30 per cent.
 - **Home automation.** Designed, built and deployed an IoT product.
 - **Three Arrows Capital.** Blockchain Research Analyst, 2020 to 2022.
 - **MSc Business Analytics**, Universiti Sains Malaysia. **BSc Electronics and Communications Engineering**, Misr International University.
