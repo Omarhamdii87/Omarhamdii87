@@ -8,6 +8,8 @@ If a check runs twice by hand, I build it once in code.
 
 For a question about the Python formula or a data row, [open a public discussion](https://github.com/Omarhamdii87/cbam-egypt-data/discussions). Use a fictional example and keep company documents private.
 
+**Planning a workshop?** Pick a case from [my speaker page](https://sessionize.com/omarhamdy/). In the [20-minute trade exercise](https://sessionize.com/s/omarhamdy/the-totals-match.-why-would-a-buyer-still-query-bo/200707), buyers and exporters start with the same total and disagree on both lines. [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/ljmly-mttbq.-lmdh-ysl-lmshtry-n-kl-bnd-fy-shhn-lyw/200708) · [Ask about a session](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-session).
+
 ### Building now
 
 | | |
@@ -19,6 +21,12 @@ For a question about the Python formula or a data row, [open a public discussion
 | [**CBAM readiness check**](https://omarhamdy.com/cbam-check/?src=github) | Five questions that show an exporter what the EU buyer will ask for |
 | [**Rules tracker**](https://omarhamdy.com/tracker/?src=github) | Sustainable finance rules for Egypt, six Gulf states and EU CBAM, each row with its official source, a change log and an RSS feed |
 | [**Condition Precedent**](https://conditionprecedent.substack.com/?utm_source=github) | My newsletter in English and [Arabic](https://alshart.substack.com/?utm_source=github). Issue headers, tables and charts are generated in code from one brand system |
+
+### For analysts and editors
+
+- [Check a loan book](https://omarhamdy.com/newsletter/#example). Correct the recycling loan, then see what the remaining four errors do to the total.
+- [Compare two electricity figures](https://omarhamdy.com/research/#grid-test). Keep emissions from 56 power plants fixed and change which generation you count.
+- [Browse the product data](https://huggingface.co/datasets/omarhamdym/cbam-egypt-defaults) or [read the methods](https://omarhamdy.com/research/).
 
 ### Writing
 
