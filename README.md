@@ -33,7 +33,7 @@ For a question about the Python formula or a data row, [open a public discussion
 ### For analysts and editors
 
 - [Explore the data and worksheet together](https://huggingface.co/collections/omarhamdym/egyptian-exports-and-carbon-data). Compare two product codes before adding the shipment totals.
-- [Compare two electricity figures](https://omarhamdy.com/research/#grid-test). Keep emissions from 56 power plants fixed and change which generation you count.
+- [Egypt’s electricity grid emission factor](https://github.com/Omarhamdii87/egypt-grid-emission-factor) · [بالعربية](https://github.com/Omarhamdii87/egypt-grid-emission-factor/blob/main/README.ar.md). Keep emissions from 56 power plants fixed and change which generation you count. [Run the notebook](https://colab.research.google.com/github/Omarhamdii87/egypt-grid-emission-factor/blob/main/egypt-grid-factor.ipynb) or [try the calculation](https://omarhamdy.com/research/#grid-test).
 - [Read the Python notebook](https://nbviewer.org/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb) or [change the order in Colab](https://colab.research.google.com/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb). Why does a 200-tonne order balance at one mix and miss by a tonne at another?
 - [Browse the product data](https://huggingface.co/datasets/omarhamdym/cbam-egypt-defaults) or [read the methods](https://omarhamdy.com/research/).
 
