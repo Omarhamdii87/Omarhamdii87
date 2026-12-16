@@ -4,6 +4,10 @@
 
 If a check runs twice by hand, I build it once in code.
 
+**Would you stop at 0.48%?** In my [20-loan exercise](https://omarhamdy.com/newsletter/#example), the reported total looks close after one correction. Four errors remain. Fix any one of them and the total looks worse. [See all four results](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb) or [choose a loan in Colab](https://colab.research.google.com/github/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb).
+
+**أي قرض تراجع بعد ذلك؟** جرّب [تصحيح الأخطاء في المحفظة الافتراضية](https://omarhamdy.com/ar/newsletter/#example) ثم [قارن النتائج في دفتر بايثون](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb). الشرح بالعربية والإنجليزية.
+
 **Checking a shipment to the EU?** [Try the calculator](https://omarhamdy.com/cbam-calculator/?src=github) with one product. If the buyer’s estimate differs, [request a review of that product](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-cbam).
 
 For a question about the Python formula or a data row, [open a public discussion](https://github.com/Omarhamdii87/cbam-egypt-data/discussions). Use a fictional example and keep company documents private.
@@ -24,7 +28,7 @@ For a question about the Python formula or a data row, [open a public discussion
 
 ### For analysts and editors
 
-- [Check a loan book](https://omarhamdy.com/newsletter/#example). Correct the recycling loan, then see what the remaining four errors do to the total.
+- [Explore the data and worksheet together](https://huggingface.co/collections/omarhamdym/egyptian-exports-and-carbon-data). Compare two product codes before adding the shipment totals.
 - [Compare two electricity figures](https://omarhamdy.com/research/#grid-test). Keep emissions from 56 power plants fixed and change which generation you count.
 - [Read the Python notebook](https://nbviewer.org/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb) or [change the order in Colab](https://colab.research.google.com/github/Omarhamdii87/urea-check/blob/main/order-mix.ipynb). Why does a 200-tonne order balance at one mix and miss by a tonne at another?
 - [Browse the product data](https://huggingface.co/datasets/omarhamdym/cbam-egypt-defaults) or [read the methods](https://omarhamdy.com/research/).
