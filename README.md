@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Omar Hamdy. Engineer first, Cairo. I build the tools lenders use to prove what they fund." width="100%"></p>
+<p align="center"><img src="assets/cairo-engineering.png" alt="Omar Hamdy. Engineer first, Cairo. I build the tools lenders use to prove what they fund." width="100%"></p>
 
 **Engineer first.** I trained in electronics and communications, ran network operations at Telecom Egypt, built a home automation product and worked as a Blockchain Research Analyst at Three Arrows Capital. Today I work on development bank credit lines in Cairo, and I build the tools that job keeps asking for.
 
@@ -12,7 +12,11 @@ If a check runs twice by hand, I build it once in code.
 
 For a question about the Python formula or a data row, [open a public discussion](https://github.com/Omarhamdii87/cbam-egypt-data/discussions). Use a fictional example and keep company documents private.
 
-**Planning a workshop?** Pick a case from [my speaker page](https://sessionize.com/omarhamdy/). In the [20-minute trade exercise](https://sessionize.com/s/omarhamdy/the-totals-match.-why-would-a-buyer-still-query-bo/200707), buyers and exporters start with the same total and disagree on both lines. [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/ljmly-mttbq.-lmdh-ysl-lmshtry-n-kl-bnd-fy-shhn-lyw/200708) · [Ask about a session](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-session).
+### Workshops in English and Arabic
+
+[Choose a workshop on Sessionize](https://sessionize.com/omarhamdy/). In the [20-minute trade exercise](https://sessionize.com/s/omarhamdy/the-totals-match.-why-would-a-buyer-still-query-bo/200707), buyers and exporters start with the same total and disagree on both lines. [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/ljmly-mttbq.-lmdh-ysl-lmshtry-n-kl-bnd-fy-shhn-lyw/200708)
+
+[Try all three cases](https://omarhamdy.com/speaking/?src=github#sessions) · [Photos and logo](https://omarhamdy.com/speaking/?src=github#press-assets) · [الصور والشعار](https://omarhamdy.com/ar/speaking/?src=github#press-assets) · [Ask about a session](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-session).
 
 ### Building now
 
@@ -20,7 +24,7 @@ For a question about the Python formula or a data row, [open a public discussion
 |---|---|
 | [**Urea worksheet**](https://omarhamdii87.github.io/urea-check/) · [بالعربية](https://omarhamdii87.github.io/urea-check/#ar) | Two 100-tonne orders agree in total and differ on both lines. Change the mix, check four Egyptian codes and download the calculation. |
 | [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | Egyptian CBAM defaults for 260 product codes, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
-| [**omarhamdy.com**](https://omarhamdy.com/?src=github) | A bilingual site I wrote from scratch: a Python generator with no runtime dependencies builds 380+ English and Arabic pages, draws its own social images, charts and A4 PDFs with Playwright, renders in CI on GitHub Actions and runs on Cloudflare Pages with an event counter that stores no identifier |
+| [**omarhamdy.com**](https://omarhamdy.com/?src=github) | A bilingual site I wrote from scratch. A Python generator with no runtime dependencies builds 380+ English and Arabic pages, draws its own social images, charts and A4 PDFs with Playwright, renders in CI on GitHub Actions and runs on Cloudflare Pages with an event counter that stores no identifier |
 | [**CBAM cost calculator**](https://omarhamdy.com/cbam-calculator/?src=github) | Certificates and cost on the EU default and on verified data. Runs in the browser, sends nothing |
 | [**CBAM readiness check**](https://omarhamdy.com/cbam-check/?src=github) | Five questions that show an exporter what the EU buyer will ask for |
 | [**Rules tracker**](https://omarhamdy.com/tracker/?src=github) | Sustainable finance rules for Egypt, six Gulf states and EU CBAM, each row with its official source, a change log and an RSS feed |
