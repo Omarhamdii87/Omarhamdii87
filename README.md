@@ -4,9 +4,9 @@
 
 If a check runs twice by hand, I build it once in code.
 
-**Would you stop at 0.48%?** In my [20-loan exercise](https://omarhamdy.com/newsletter/#example), the reported total looks close after one correction. Four errors remain. Fix any one of them and the total looks worse. [See all four results](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb) or [choose a loan in Colab](https://colab.research.google.com/github/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb).
+**Would you stop at 0.48%?** In my [20-loan exercise](https://omarhamdy.com/newsletter/#example), the reported total looks close after one correction. Four errors remain. Fix any one of them and the total looks worse. [See all four results](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb), [choose a loan in Colab](https://colab.research.google.com/github/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb) or [try it as a 20-minute workshop](https://sessionize.com/s/omarhamdy/one-loan-fixed.-would-you-sign-off-on-the-total/200740).
 
-**أي قرض تراجع بعد ذلك؟** جرّب [تصحيح الأخطاء في المحفظة الافتراضية](https://omarhamdy.com/ar/newsletter/#example) ثم [قارن النتائج في دفتر بايثون](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb). الشرح بالعربية والإنجليزية.
+**أي قرض تراجع بعد ذلك؟** جرّب [تصحيح الأخطاء في المحفظة الافتراضية](https://omarhamdy.com/ar/newsletter/#example) ثم [قارن النتائج في دفتر بايثون](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb). [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/shwhn-qrdan-whdan.-hl-ntmd-ljmly-lan/200741).
 
 **Checking a shipment to the EU?** [Try the calculator](https://omarhamdy.com/cbam-calculator/?src=github) with one product. If the buyer’s estimate differs, [request a review of that product](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-cbam).
 
