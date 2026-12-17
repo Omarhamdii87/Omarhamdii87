@@ -20,7 +20,17 @@ I’m an engineer and IFC EDGE Expert working in sustainable finance in Cairo. I
 
 **أي قرض تراجع بعد ذلك؟** جرّب [تصحيح الأخطاء في المحفظة الافتراضية](https://omarhamdy.com/ar/newsletter/#example) ثم [قارن النتائج في دفتر بايثون](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb). [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/shwhn-qrdan-whdan.-hl-ntmd-ljmly-lan/200741).
 
-**Checking a shipment to the EU?** [Try the calculator](https://omarhamdy.com/cbam-calculator/?src=github) with one product. If the buyer’s estimate differs, [request a review of that product](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-cbam).
+### Check a financing file
+
+Choose a [company](https://omarhamdy.com/test/company/?src=github-readme), [project](https://omarhamdy.com/test/project/?src=github-readme) or [non-bank lender](https://omarhamdy.com/test/institution/?src=github-readme). Each review lists the documents you still need. Your answers stay in your browser.
+
+اختر [شركة](https://omarhamdy.com/ar/test/company/?src=github-readme) أو [مشروعاً](https://omarhamdy.com/ar/test/project/?src=github-readme) أو [جهة تمويل غير مصرفي](https://omarhamdy.com/ar/test/institution/?src=github-readme). تحصل على قائمة بالمستندات الناقصة وتبقى إجاباتك في متصفحك.
+
+### Check an export shipment
+
+[Try the calculator](https://omarhamdy.com/cbam-calculator/?src=github) with one product. If the buyer’s estimate differs, [request a review of that product](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-cbam).
+
+[افحص جاهزية ملف التصدير](https://omarhamdy.com/ar/cbam-check/?src=github) ثم [احسب تكلفة الشهادات بالعربية](https://omarhamdy.com/ar/cbam-calculator/?src=github).
 
 For a question about the Python formula or a data row, [open a public discussion](https://github.com/Omarhamdii87/cbam-egypt-data/discussions). Use a fictional example and keep company documents private.
 
