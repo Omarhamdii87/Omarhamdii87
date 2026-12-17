@@ -1,8 +1,20 @@
 <p align="center"><img src="assets/cairo-engineering.png" alt="Omar Hamdy. Engineer first, Cairo. I build the tools lenders use to prove what they fund." width="100%"></p>
 
-**Engineer first.** I trained in electronics and communications, ran network operations at Telecom Egypt, built a home automation product and worked as a Blockchain Research Analyst at Three Arrows Capital. Today I work on development bank credit lines in Cairo, and I build the tools that job keeps asking for.
+## Omar Hamdy | عمر حمدي
 
-If a check runs twice by hand, I build it once in code.
+I’m an engineer and IFC EDGE Expert working in sustainable finance in Cairo. I build small tools that let a reader check a calculation, change a single input and see what happens. [My background and published work](https://omarhamdy.com/record/?src=github-readme)
+
+أعمل في التمويل المستدام بالقاهرة. أتيح البيانات وطريقة الحساب لتستطيع تجربة افتراض آخر ومراجعة النتيجة بنفسك. [نبذة عني وأعمالي](https://omarhamdy.com/ar/record/?src=github-readme)
+
+### Try a calculation
+
+| Question | English | العربية |
+| --- | --- | --- |
+| Why can the same electricity saving give two emissions figures? | [Compare both calculations](https://omarhamdy.com/research/?src=github-readme#grid-test) | [قارن طريقتَي الحساب](https://omarhamdy.com/ar/research/?src=github-readme#grid-test) |
+| What happens to solar payback when a factory closes for the weekend? | [Read the factory case](https://omarhamdy.com/research/factory-solar-payback/?src=github-readme) | [استرداد تكلفة الطاقة الشمسية](https://omarhamdy.com/ar/research/factory-solar-payback/?src=github-readme) |
+| Can two shipment totals match while the individual lines differ? | [Change the order](https://omarhamdii87.github.io/urea-check/) | [غيّر كميات الطلبية](https://omarhamdii87.github.io/urea-check/#ar) |
+
+### Check a loan portfolio
 
 **Would you stop at 0.48%?** In my [20-loan exercise](https://omarhamdy.com/newsletter/#example), the reported total looks close after one correction. Four errors remain. Fix any one of them and the total looks worse. [See all four results](https://github.com/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb), [choose a loan in Colab](https://colab.research.google.com/github/Omarhamdii87/Omarhamdii87/blob/main/examples/second-check.ipynb) or [try it as a 20-minute workshop](https://sessionize.com/s/omarhamdy/one-loan-fixed.-would-you-sign-off-on-the-total/200740).
 
@@ -18,9 +30,9 @@ For a question about the Python formula or a data row, [open a public discussion
 
 [Try all three cases](https://omarhamdy.com/speaking/?src=github#sessions) · [Photos and logo](https://omarhamdy.com/speaking/?src=github#press-assets) · [الصور والشعار](https://omarhamdy.com/ar/speaking/?src=github#press-assets) · [Ask about a session](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-session).
 
-### Building now
+### Code, data and working files
 
-| | |
+| Project | What you can check |
 |---|---|
 | [**Urea worksheet**](https://omarhamdii87.github.io/urea-check/) · [بالعربية](https://omarhamdii87.github.io/urea-check/#ar) | Two 100-tonne orders agree in total and differ on both lines. Change the mix, check four Egyptian codes and download the calculation. |
 | [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | Egyptian CBAM defaults for 260 product codes, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
