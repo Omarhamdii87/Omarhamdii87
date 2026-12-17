@@ -34,6 +34,7 @@ For a question about the Python formula or a data row, [open a public discussion
 
 | Project | What you can check |
 |---|---|
+| [**English and Arabic finance glossary**](https://github.com/Omarhamdii87/arabic-finance-glossary) · [المعجم](https://github.com/Omarhamdii87/arabic-finance-glossary/blob/main/INDEX.md) | Search 90 terms offline or [try the notebook](https://colab.research.google.com/github/Omarhamdii87/arabic-finance-glossary/blob/main/lookup.ipynb). Compare the borrower’s drawdown with the lender’s disbursement. |
 | [**Urea worksheet**](https://omarhamdii87.github.io/urea-check/) · [بالعربية](https://omarhamdii87.github.io/urea-check/#ar) | Two 100-tonne orders agree in total and differ on both lines. Change the mix, check four Egyptian codes and download the calculation. |
 | [**cbam-egypt-data**](https://github.com/Omarhamdii87/cbam-egypt-data) | Egyptian CBAM defaults for 260 product codes, with 2025 EU imports, plus the certificate formula as a small tested Python module. Data CC BY 4.0, code MIT, [DOI 10.5281/zenodo.24664141](https://doi.org/10.5281/zenodo.24664141) |
 | [**omarhamdy.com**](https://omarhamdy.com/?src=github) | A bilingual site I wrote from scratch. A Python generator with no runtime dependencies builds 380+ English and Arabic pages, draws its own social images, charts and A4 PDFs with Playwright, renders in CI on GitHub Actions and runs on Cloudflare Pages with an event counter that stores no identifier |
