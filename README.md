@@ -36,6 +36,10 @@ For a question about the Python formula or a data row, [open a public discussion
 
 ### Workshops in English and Arabic
 
+**Would you release the second payment?** A factory sends a stamped receipt for a permit application. Read step 8 of the [fictional case](https://omarhamdy.com/toolkit/esdd-checklist/?src=github#s6) and decide which document you need.
+
+**هل تصرف الدفعة الثانية؟** معك إيصال مختوم بطلب التصريح. اقرأ [الخطوة الثامنة في المثال الافتراضي](https://omarhamdy.com/ar/toolkit/esdd-checklist/?src=github#s6) وحدّد المستند الذي تحتاج إليه.
+
 [Choose a workshop on Sessionize](https://sessionize.com/omarhamdy/). In the [20-minute trade exercise](https://sessionize.com/s/omarhamdy/the-totals-match.-why-would-a-buyer-still-query-bo/200707), buyers and exporters start with the same total and disagree on both lines. [وصف الورشة بالعربية](https://sessionize.com/s/omarhamdy/ljmly-mttbq.-lmdh-ysl-lmshtry-n-kl-bnd-fy-shhn-lyw/200708)
 
 [Try all three cases](https://omarhamdy.com/speaking/?src=github#sessions) · [Photos and logo](https://omarhamdy.com/speaking/?src=github#press-assets) · [الصور والشعار](https://omarhamdy.com/ar/speaking/?src=github#press-assets) · [Ask about a session](https://omarhamdy.com/work/?src=github&utm_source=github&utm_medium=profile&utm_campaign=work#brief-session).
@@ -51,7 +55,7 @@ For a question about the Python formula or a data row, [open a public discussion
 | [**CBAM cost calculator**](https://omarhamdy.com/cbam-calculator/?src=github) | Certificates and cost on the EU default and on verified data. Runs in the browser, sends nothing |
 | [**CBAM readiness check**](https://omarhamdy.com/cbam-check/?src=github) | Five questions that show an exporter what the EU buyer will ask for |
 | [**Rules tracker**](https://omarhamdy.com/tracker/?src=github) | Sustainable finance rules for Egypt, six Gulf states and EU CBAM, each row with its official source, a change log and an RSS feed |
-| [**Condition Precedent**](https://conditionprecedent.substack.com/?utm_source=github) | My newsletter in English and [Arabic](https://alshart.substack.com/?utm_source=github). Issue headers, tables and charts are generated in code from one brand system |
+| [**Condition Precedent**](https://conditionprecedent.substack.com/?utm_source=github) | Read in English, [in Arabic](https://alshart.substack.com/?utm_source=github) or [on LinkedIn](https://www.linkedin.com/newsletters/condition-precedent-7523056126179831808/). Issue headers, tables and charts are generated in code from one brand system |
 
 ### For analysts and editors
 
