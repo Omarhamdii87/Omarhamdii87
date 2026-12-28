@@ -10,6 +10,7 @@ I’m an engineer and IFC EDGE Expert working in sustainable finance in Cairo. I
 
 | Question | English | العربية |
 | --- | --- | --- |
+| Can both routes get faster while the average wait grows? | [Move ten tickets](https://omarhamdy.com/tools/delivery/?src=github-readme) · [Class kit](examples/ten-orders/) | [الغدا وصل أسرع؟](https://omarhamdy.com/ar/tools/delivery/?src=github-readme) · [ورقة اللعب](examples/ten-orders/class-ar.pdf) |
 | Why can the same electricity saving give two emissions figures? | [Compare both calculations](https://omarhamdy.com/research/?src=github-readme#grid-test) | [قارن طريقتَي الحساب](https://omarhamdy.com/ar/research/?src=github-readme#grid-test) |
 | What happens to solar payback when a factory closes for the weekend? | [Read the factory case](https://omarhamdy.com/research/factory-solar-payback/?src=github-readme) | [استرداد تكلفة الطاقة الشمسية](https://omarhamdy.com/ar/research/factory-solar-payback/?src=github-readme) |
 | Can two shipment totals match while the individual lines differ? | [Change the order](https://omarhamdii87.github.io/urea-check/) | [غيّر كميات الطلبية](https://omarhamdii87.github.io/urea-check/#ar) |
