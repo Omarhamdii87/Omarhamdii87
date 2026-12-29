@@ -1,8 +1,12 @@
 # Did lunch arrive faster? · الغدا وصل أسرع؟
 
-A fictional sandwich shop in Cairo sends out ten lunch orders a day. Both routes get five minutes faster. Can the daily average go **up**? Make a prediction before opening the order list.
+A fictional sandwich shop in Cairo delivers ten lunches a day. Yesterday eight went nearby and two went far. The average was **21 minutes**. Today both routes are five minutes faster. Did the average fall, did it rise, or do you need one more fact?
 
-محل سندوتشات في القاهرة بيوصّل عشر طلبات كل يوم. وفّر خمس دقايق في المشوار القريب وخمس دقايق في المشوار البعيد. ممكن متوسط وقت التوصيل **يزيد**؟ اختار إجابتك قبل ما تبص على الطلبات.
+تخيّل محل سندوتشات في القاهرة بيوصّل عشر طلبات كل يوم. امبارح ٨ طلبات راحوا قريب واتنين بعيد. المتوسط كان **٢١ دقيقة**. النهارده وفّر خمس دقايق في كل مشوار. المتوسط قلّ، زاد، ولّا لسه ناقصك معلومة؟
+
+**For the group** · Share the play link or page 1 only. Open the data after the vote.
+
+**لو هتلعبوا مع بعض** · شارك لينك اللعبة أو الصفحة الأولى بس. افتح البيانات بعد التصويت.
 
 | | English | العربية |
 | --- | --- | --- |
@@ -14,13 +18,13 @@ A fictional sandwich shop in Cairo sends out ten lunch orders a day. Both routes
 
 Print single-sided. Give each pair only page 1. Start with eight near tickets and two far tickets on opposite sides of a pencil. Let each player vote before seeing today’s order counts. A player can ask for more information.
 
-Then keep the pencil still and move six tickets from near to far. How long did the average customer wait? What changed for the team? If you were the manager, which numbers would you want before giving a bonus?
+Ask each player to name one number they would check before deciding whether the team earned a bonus. Then open the teacher key below.
 
 ## اتنين وقلم
 
 اطبع كل صفحة لوحدها وادّي كل اتنين الصفحة الأولى بس. حطّوا ٨ تذاكر للقريب على شمال القلم وتذكرتين للبعيد على يمينه. كل واحد يتوقّع لوحده. ينفع تقول إنك محتاج تعرف أكتر.
 
-سيب القلم مكانه وانقل ٦ تذاكر من القريب للبعيد. إيه اللي اتغيّر للزبون؟ وإيه اللي اتغيّر لفريق التوصيل؟ لو إنت المدير، هتطلب تشوف أنهي أرقام قبل ما تقرّر المكافأة؟
+لو إنت المدير، إيه أول رقم هتطلب تشوفه قبل ما تقرّر المكافأة؟ اسمع إجابة كل واحد وبعدين افتح دليل الميسّر تحت.
 
 ## Plot the orders
 
@@ -35,6 +39,10 @@ Both CSVs describe the same orders. Choose **one** file and use the download but
 
 <details>
 <summary>Teacher key and a fresh challenge · الإجابة وتحدّي جديد</summary>
+
+Keep the pencil still and move six tickets from near to far. Give near orders 10 minutes each and far orders 40. What changed for the customer? What changed for the team?
+
+سيب القلم مكانه وانقل ٦ تذاكر من القريب للبعيد. احسب ١٠ دقايق لكل طلب قريب و٤٠ لكل طلب بعيد. إيه اللي اتغيّر للزبون؟ وإيه اللي اتغيّر لفريق التوصيل؟
 
 | Day | Near | Far | Total time | Mean |
 | --- | --- | --- | ---: | ---: |
