@@ -6,6 +6,8 @@ I’m an engineer and IFC EDGE Expert working in sustainable finance in Cairo. I
 
 أعمل في التمويل المستدام بالقاهرة. أتيح البيانات وطريقة الحساب لتستطيع تجربة افتراض آخر ومراجعة النتيجة بنفسك. [نبذة عني وأعمالي](https://omarhamdy.com/ar/record/?src=github-readme)
 
+> **Free Desk Pack and weekly worked cases:** Subscribe to [Condition Precedent (EN)](https://conditionprecedent.substack.com/subscribe?utm_source=github&utm_medium=profile_readme&utm_campaign=desk_pack) or [Al Shart (AR)](https://alshart.substack.com/subscribe?utm_source=github&utm_medium=profile_readme&utm_campaign=desk_pack_ar) to get 3 plain-language guides (EU CBAM, FRA Decision 36, EDGE green building loans) and 8 editable Excel and PDF checklists in the welcome email. Also every Tuesday on [LinkedIn Newsletter](https://www.linkedin.com/newsletters/condition-precedent-7523056126179831808/).
+
 ### Try a calculation
 
 | Question | English | العربية |
